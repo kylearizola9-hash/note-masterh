@@ -1,4 +1,4 @@
-const GEMINI_API_KEY = "PASTE_YOUR_GEMINI_API_KEY_HERE";
+const GEMINI_API_KEY = "AIzaSyC9AipfyuigBIK852RVwjoQbi8t1kEa7x8";
 
 const fileInput = document.getElementById("fileInput");
 const summarizeBtn = document.getElementById("summarizeBtn");
