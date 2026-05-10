@@ -1,0 +1,118 @@
+:root {
+  --bg: #f5f7fb;
+  --card: white;
+  --text: #111827;
+  --accent: #4f46e5;
+}
+
+body.dark {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: white;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s;
+}
+
+.app {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+button {
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  background: var(--accent);
+  color: white;
+  font-weight: bold;
+}
+
+.upload-section,
+.folder-section,
+.notes-section {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+
+input[type="text"] {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  width: 200px;
+}
+
+.folder-create {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#folders {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.folder {
+  padding: 15px;
+  border-radius: 15px;
+  color: white;
+  min-width: 120px;
+  font-weight: bold;
+}
+
+.note-card {
+  background: var(--bg);
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 15px;
+}
+
+.note-card h3 {
+  margin-top: 0;
+}
+
+.note-buttons {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 180px;
+  border-radius: 12px;
+  padding: 12px;
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .folder-create {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+}

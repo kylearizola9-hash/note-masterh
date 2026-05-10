@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Note Master</title>
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+<div class="app">
+
+  <header>
+    <h1>📘 Note Master</h1>
+
+    <button id="themeToggle">🌙</button>
+  </header>
+
+  <section class="upload-section">
+    <input type="file" id="fileInput" multiple accept="image/*,.pdf" />
+
+    <button id="summarizeBtn">Summarize Files</button>
+  </section>
+
+  <section class="folder-section">
+    <h2>Folders</h2>
+
+    <div class="folder-create">
+      <input type="text" id="folderName" placeholder="Folder Name" />
+
+      <input type="color" id="folderColor" value="#4f46e5" />
+
+      <button id="createFolderBtn">Create Folder</button>
+    </div>
+
+    <div id="folders"></div>
+  </section>
+
+  <section class="notes-section">
+    <h2>Saved Notes</h2>
+
+    <div id="notesContainer"></div>
+  </section>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
